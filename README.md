@@ -7,18 +7,18 @@ Defend your base on a weighted grid, one command and one simulation tick at a ti
 [![License: not specified](https://img.shields.io/badge/license-not%20specified-lightgrey)](#license)
 [![GitHub stars](https://img.shields.io/github/stars/ghostyash18/Terminal-Tower-Defense)](https://github.com/ghostyash18/Terminal-Tower-Defense/stargazers)
 
-## 🎮 Demo
+##  Demo
 
 <!-- TODO: Record a gameplay clip and add it at docs/demo.gif. -->
 ![Terminal Tower Defense gameplay](docs/demo.gif)
 
 To make the GIF, record a terminal session with [asciinema](https://asciinema.org/) and convert it with [agg](https://github.com/asciinema/agg), or capture it with [VHS](https://github.com/charmbracelet/vhs). The demo file is not in the repository yet.
 
-## 🏰 About
+##  About
 
 Terminal Tower Defense is a turn-based Python game where you place towers to stop enemy waves from reaching your base. Its terminal interface makes the board, commands, and simulation state visible as text, while the game logic exercises weighted-grid pathfinding and a custom binary min-heap.
 
-## ✨ Features
+##  Features
 
 - Fixed 11 × 21 grid with walls, open ground, and slower mud.
 - Cannon, Sniper, and Frost towers; upgrade, sell, and choose targeting priority.
@@ -27,7 +27,7 @@ Terminal Tower Defense is a turn-based Python game where you place towers to sto
 - Build validation prevents blocking the spawn or an active enemy's route.
 - Seven `unittest` cases; no third-party runtime packages.
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Requirements
 
@@ -62,7 +62,7 @@ python3 -m unittest discover -s tests -v
 
 On Windows, use `py -3 -m unittest discover -s tests -v`.
 
-## 🕹️ How to Play
+##  How to Play
 
 Protect the base (`B`) from enemies entering at the spawn (`S`). You begin with **20 lives** and **180 gold**. Build towers on open ground or mud, start a wave, and advance the simulation with `step`. Towers automatically attack enemies in range; defeated enemies award gold, while each enemy that reaches the base costs one life.
 
@@ -88,7 +88,7 @@ Enter one command at the `>` prompt. Type `help` in game to show the same comman
 | `help` | Show available commands. |
 | `quit` or `exit` | Leave the game. |
 
-## 🗼 Towers and Enemies
+##  Towers and Enemies
 
 Tower range uses Manhattan distance. Damage and range below are base stats; towers start at level 1.
 
@@ -108,7 +108,7 @@ Each upgrade costs `35 × current level`, adds 5 damage and 1 range, and reduces
 
 `first` targeting selects the enemy with the least remaining path cost to the base; `weakest` and `strongest` select by current health.
 
-## ⚙️ Configuration and Customization
+##  Configuration and Customization
 
 The map and starting values are defined in `GameEngine` in `engine.py`; tower and enemy stats are in `entities.py`. There is one built-in 11 × 21 map, with spawn at `(5, 1)` and base at `(5, 19)`. It contains impassable `X` walls, open `.` ground, and `~` mud. The renderer also uses `C`, `N`, and `F` for towers, `s`, `g`, and `T` for enemies, and `*` for the optional path overlay.
 
@@ -128,7 +128,7 @@ XXXXXXXXXXXXXXXXXXXXX
 
 There are no configuration files, map loader, difficulty settings, or save files. Change the source constants to customize the game.
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```text
 .
@@ -146,13 +146,13 @@ There are no configuration files, map loader, difficulty settings, or save files
     └── test_game.py        # Unit tests for heap, paths, waves, and targeting
 ```
 
-## 🧰 Built With
+##  Built With
 
 - Python and its standard library (`dataclasses`, `typing`, and `unittest`).
 - A custom generic binary min-heap, used for pathfinding frontiers, spawn scheduling, and target selection.
 - Weighted-grid graph algorithms: A* for point-to-point paths and reverse-Dijkstra for rerouting and distance-to-base queries.
 
-## 🛣️ Roadmap
+##  Roadmap
 
 - [ ] Add a finite campaign or explicit victory condition.
 - [ ] Load multiple maps and difficulty settings from external configuration.
@@ -160,7 +160,7 @@ There are no configuration files, map loader, difficulty settings, or save files
 - [ ] Expand automated tests for combat, upgrades, selling refunds, and game-over behavior.
 - [ ] Add a recorded gameplay demo.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome. Open an issue to discuss a change, then submit a pull request with a focused diff and tests for new behavior. Run the existing suite before submitting:
 
@@ -170,10 +170,10 @@ python3 -m unittest discover -s tests -v
 
 On Windows, run `py -3 -m unittest discover -s tests -v`.
 
-## 📄 License
+##  License
 
 No `LICENSE` file is present in this repository, so the project's reuse and distribution terms are not specified.
 
-## 👤 Author
+##  Author
 
 Repository maintainer: [@ghostyash18](https://github.com/ghostyash18).
