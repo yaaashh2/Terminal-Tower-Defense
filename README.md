@@ -7,6 +7,10 @@ Defend your base on a weighted grid, one command and one simulation tick at a ti
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/yaaashh2/Terminal-Tower-Defense)](https://github.com/yaaashh2/Terminal-Tower-Defense/stargazers)
 
+## Demo
+
+![Terminal Tower Defense Gameplay](docs/demo.png)
+
 ##  About
 
 Terminal Tower Defense is a turn-based Python game where you place towers to stop enemy waves from reaching your base. Its terminal interface makes the board, commands, and simulation state visible as text, while the game logic exercises weighted-grid pathfinding and a custom binary min-heap.
