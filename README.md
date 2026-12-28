@@ -4,15 +4,8 @@ Defend your base on a weighted grid, one command and one simulation tick at a ti
 
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Platform: terminal](https://img.shields.io/badge/platform-terminal-lightgrey)](#quick-start)
-[![License: not specified](https://img.shields.io/badge/license-not%20specified-lightgrey)](#license)
-[![GitHub stars](https://img.shields.io/github/stars/ghostyash18/Terminal-Tower-Defense)](https://github.com/ghostyash18/Terminal-Tower-Defense/stargazers)
-
-##  Demo
-
-<!-- TODO: Record a gameplay clip and add it at docs/demo.gif. -->
-![Terminal Tower Defense gameplay](docs/demo.gif)
-
-To make the GIF, record a terminal session with [asciinema](https://asciinema.org/) and convert it with [agg](https://github.com/asciinema/agg), or capture it with [VHS](https://github.com/charmbracelet/vhs). The demo file is not in the repository yet.
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/yaaashh2/Terminal-Tower-Defense)](https://github.com/yaaashh2/Terminal-Tower-Defense/stargazers)
 
 ##  About
 
@@ -38,7 +31,7 @@ Terminal Tower Defense is a turn-based Python game where you place towers to sto
 Clone the project:
 
 ```text
-git clone https://github.com/ghostyash18/Terminal-Tower-Defense.git
+git clone https://github.com/yaaashh2/Terminal-Tower-Defense.git
 cd Terminal-Tower-Defense
 ```
 
@@ -172,8 +165,8 @@ On Windows, run `py -3 -m unittest discover -s tests -v`.
 
 ##  License
 
-No `LICENSE` file is present in this repository, so the project's reuse and distribution terms are not specified.
+This project is licensed under the [MIT License](LICENSE).
 
 ##  Author
 
-Repository maintainer: [@ghostyash18](https://github.com/ghostyash18).
+Repository maintainer: [@yaaashh2](https://github.com/yaaashh2).
